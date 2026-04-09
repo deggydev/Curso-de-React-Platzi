@@ -1,0 +1,54 @@
+$primary-color: #e4170d;
+$secondary-color: #ffd0d0;
+
+.card {
+    border: 1px solid $primary-color;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+    background-color: $secondary-color;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px; 
+}
+
+.title {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.description {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.button {
+    padding: 10px;
+    border: 1px solid $primary-color;
+    border-radius: 5px;
+    background-color: $primary-color;
+    color: white;
+    cursor: pointer;
+}
